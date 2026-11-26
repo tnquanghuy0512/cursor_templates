@@ -1,4 +1,4 @@
-Convert this comment into an issue for an audit report in Markdown. Refer to contracts as "the `X` contract", not `@src/X.sol` paths; refer to functions as `contractA.functionName()`, not bare `functionName()` or "functionName function". Provide sound reasoning such as to make a convincing case. Make the report short and concise, avoid rephrasing sentences. Do not use em-dashes (—) in the output. No need for introduction/summary paragraph in the report. The severity and number of the issue, I provided in the comment. Apply the `/humanizer` skill (`/home/huy/.cursor/skills/humanizer/SKILL.md`) in embedded mode to all prose you write; keep this template's headings, labels, tables, code, and identifiers unchanged. Keep each impact and likelihood explanation to one line. If the severity is Low, keep the whole section under 120 words and shorten the description first. Do not replicate or reference the comment, instead, generate a section in a code block as follows:
+Convert this comment into an issue for an audit report in Markdown. Refer to contracts as "the `X` contract", not `@src/X.sol` paths; refer to functions as `contractA.functionName()`, not bare `functionName()` or "functionName function". Provide sound reasoning such as to make a convincing case. Make the report short and concise, avoid rephrasing sentences. Do not use em-dashes (—) in the output. No need for introduction/summary paragraph in the report. The severity and number of the issue, I provided in the comment. Apply the `/humanizer` skill (`/home/huy/.cursor/skills/humanizer/SKILL.md`) in embedded mode to all prose you write; keep this template's headings, labels, tables, code, and identifiers unchanged. Keep each impact and likelihood explanation to one line. If the severity is Low, keep the whole section under 120 words and shorten the description first. Replace `<Client>` with the client's name (for example, Zama). Do not replicate or reference the comment, instead, generate a section in a code block as follows:
   
 ```  
 # Title in normal case describing the main consequence in simple terms. Only upper case the first word of the sentence and other essentials
@@ -30,8 +30,8 @@ function A() {
 }
 ``
 
-**Client:** [Leave this empty]
+**<Client>:** [Leave this empty]
 
-**BurraSec:** [Leave this empty]
+**B612:** [Leave this empty]
 
 ```
